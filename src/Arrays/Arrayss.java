@@ -19,5 +19,8 @@ public class Arrayss {
             System.out.println("index[" + i + "]" + a[i]);
     }
 
+    public void input(int[]a){
+        System.out.println("enter");
+    }
 
 }
