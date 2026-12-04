@@ -20,7 +20,14 @@ public class Arrayss {
     }
 
     public void input(int[]a){
-        System.out.println("enter");
+        System.out.println("enter"+a.length+"numbers:");
+        for (int i=0;i<a.length;i++);
+
+
+
     }
+
+
+
 
 }
